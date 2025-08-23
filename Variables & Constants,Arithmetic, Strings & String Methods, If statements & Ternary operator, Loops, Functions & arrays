@@ -1,0 +1,97 @@
+Variables & Constants, Arithmetic
+ 
+javascript
+  
+// a. Ask the user for their name and a number.
+const userName = prompt("Please enter your name:");
+const userNumber = parseFloat(prompt("Please enter a number:"));
+
+// b. Create a constant BASE_NUMBER of your choice.
+const BASE_NUMBER = 10;
+
+// c. Calculate the sum, difference, product, and quotient between BASE_NUMBER and the user's number, and log the results.
+const sum = BASE_NUMBER + userNumber;
+const difference = BASE_NUMBER - userNumber;
+const product = BASE_NUMBER * userNumber;
+const quotient = BASE_NUMBER / userNumber;
+
+console.log(Sum: ${sum});
+console.log(Difference: ${difference});
+console.log(Product: ${product});
+console.log(Quotient: ${quotient});
+ 
+ 
+2. Strings & String Methods
+ 
+javascript
+  
+// a. Ask the user for a short sentence.
+const sentence = prompt("Please enter a short sentence:");
+
+// b. Convert it to uppercase and lowercase.
+const uppercaseSentence = sentence.toUpperCase();
+const lowercaseSentence = sentence.toLowerCase();
+
+console.log(Uppercase: ${uppercaseSentence});
+console.log(Lowercase: ${lowercaseSentence});
+ 
+ 
+3. If Statements & Ternary Operator
+ 
+javascript
+  
+// a. Check if the user's number is positive or negative using an if statement.
+const userNumberCheck = parseFloat(prompt("Please enter a number to check:"));
+
+if (userNumberCheck > 0) {
+  console.log("The number is positive.");
+} else if (userNumberCheck < 0) {
+  console.log("The number is negative.");
+} else {
+  console.log("The number is zero.");
+}
+
+// b. Do the same using a ternary operator.
+const result = userNumberCheck > 0 ? "Positive" : userNumberCheck < 0 ? "Negative" : "Zero";
+console.log(The number is ${result}.);
+ 
+ 
+4. Loops
+ 
+javascript
+  
+// a. Use a for loop to print numbers from 1 to the user's number.
+const userNumberLimit = parseInt(prompt("Please enter a number for the loop limit:"));
+
+for (let i = 1; i <= userNumberLimit; i++) {
+  console.log(i);
+}
+
+// b. Use a while loop to count down from 5.
+let count = 5;
+while (count >= 1) {
+  console.log(count);
+  count--;
+}
+ 
+ 
+5. Functions & Arrays
+ 
+javascript
+  
+// a. Create a function greetUser(name) that prints "Hello, [name]!".
+function greetUser(name) {
+  console.log(Hello, ${name}!);
+}
+
+greetUser(userName); // Using the name from the first task
+
+// b. Ask the user to input 3 favorite fruits into an array and display it.
+const fruits = [];
+for (let i = 0; i < 3; i++) {
+  const fruit = prompt(Please enter your favorite fruit ${i + 1}:);
+  fruits.push(fruit);
+}
+
+console.log("Your favorite fruits are:");
+console.log(fruits);
